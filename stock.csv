@@ -1,0 +1,7 @@
+item name,current quantity,reorder threshold
+Laptop,8,10
+Mouse,50,20
+Keyboard,2,10
+Monitor,15,15
+USB Cable,0,8
+Headphones,18,25

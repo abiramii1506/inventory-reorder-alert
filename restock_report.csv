@@ -1,0 +1,5 @@
+Item,Current Quantity,Threshold,Priority
+Laptop,8,10,Low
+Keyboard,2,10,Low
+USB Cable,0,8,Critical
+Headphones,18,25,Low
